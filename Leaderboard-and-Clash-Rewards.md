@@ -22,3 +22,37 @@ Finally, at the top, you can switch between the global ladder (4.) and the clash
 ![image](https://user-images.githubusercontent.com/12151584/135701605-881cdc3d-7916-4cfa-afd1-9f40209b1c6d.png)
 
 Tournaments happen every week, at the end of each week, winners are announced and those winners will receive prizes. The winners are decided by how many matches they won on the period of the tournament (which lasts for a week)
+
+### Reward Distribution
+Every week on Tuesday at 5-7PM UTC rewards are distributed.
+
+* Top 60 players on the clash ladder of the last week are getting these minimum rewards (Snapshot Sundays 11:59PM UTC):
+* Top 60 players on the global ladder getting these minimum rewards (Snapshot shortly before distribution starts):
+
+Global Ladder
+| Place | Pixeltoken |
+| 1 | 250 |
+| 2 | 200 |
+| 3 | 150 |
+| 4 | 125 |
+| 5-10 | 100 |
+| 11-20 | 90 |
+| 21-30 | 80 |
+| 31-40 | 70 |
+| 41-40 | 60 |
+| 51-60 | 50 |
+
+Clash Ladder
+| Place | Pixeltoken |
+| 1 | 160 |
+| 2 | 125 |
+| 3 | 110 |
+| 4 | 80 |
+| 5-10 | 70 |
+| 11-20 | 65 |
+| 21-30 | 60 |
+| 31-40 | 50 |
+| 41-40 | 40 |
+| 51-60 | 30 |
+
+Based on DAO treasury, tokenprice and fees earned through pixelparty, the rewards are raised.
