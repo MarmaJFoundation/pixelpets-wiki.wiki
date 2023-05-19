@@ -100,6 +100,18 @@ Being Common: 10%, Rare: 20%, Epic: 32%, Legendary 45%
 Some pets get hatched more often then others pets, currently there are 3 categories: Common: 85% Rare: 19% Very Rare: 1%
 
 Depending on drop chance pets are a bit stronger.
+
+### Merging Pets
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/be78f0f3-9d0e-413b-9d1e-7f2d42e884e1)
+
+It's possible to merge two pets of the same type and rarity to enhance the power level of the primary pet and also increase the rarity if the power level is already at 100.
+
+The improvement of the power level is calculated by primary pet ```power level + secondary pet power level / 30 + 1```
+
+The improvement of the rarity is calculated by ```78 + secondary pet power level / 30 + 1 * 2```
+
+For the final pet the train level of the primary pet is taken.
+
 ## Some other information
 
 ### Fighting Points
