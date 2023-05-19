@@ -96,6 +96,10 @@ Speed increases the chance that your creature will dodge an attack.
 The creature's rarity is tied to the egg from which it hatched from. The rarity of a creature will increase its stats by 10% for each rarity rank.
 Being Common: 10%, Rare: 20%, Epic: 32%, Legendary 45%
 
+### Drop Chance
+Some pets get hatched more often then others pets, currently there are 3 categories: Common: 85% Rare: 19% Very Rare: 1%
+
+Depending on drop chance pets are a bit stronger.
 ## Some other information
 
 ### Fighting Points
