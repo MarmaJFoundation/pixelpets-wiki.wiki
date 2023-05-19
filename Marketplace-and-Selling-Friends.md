@@ -12,7 +12,7 @@ Once you have chosen your favorite offer, you can buy them and they will be your
 
 ![image](https://user-images.githubusercontent.com/12151584/135701722-d42f3f90-1466-4c07-b920-4aa3904b04dc.png)
 
-### Selling your pets
+## Selling your pets
 ![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/900d38d4-d4ab-47f4-9f19-72adae313f2a)
 
 In order to sell your pets, you have to do it from the main screen. Simply click on your pets and input a price that you wish to sell it for.
