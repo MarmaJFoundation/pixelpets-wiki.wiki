@@ -114,10 +114,49 @@ For the final pet the train level of the primary pet is taken.
 
 ## Some other information
 
+### Starting Tips
+Here are some good starting tips if you're new to Pixel Pets!
+
+1. Buy a bunch of really weak pets.
+
+Buying several pets allow you to play the game more often, making your pets simultaneously stronger faster. You should aim for a full roster (28/28) but half of that will already ensure that you can play matches without having to constantly wait for units to stop being injured.
+
+2. Train and Hatch while Offline.
+
+Training is better when you're about to leave the game untouched for several hours, this will ensure that once you get back in, you have eggs to hatch and trained creatures ready to fight.
+
+3. Balance out your creature types
+
+Having a variety of different creatures can ensure that you won't get knocked down by someone who has a creature type that is stronger than yours! Make it varied.
+
+4. Keep an eye on the market.
+
+A lot of players just want to make a quick buck, take advantage of that! You can find really good and strong pets in the market every now and then, and those will guarantee that you can climb rank like no one other.
+
+### Evolving Pets
+At certain levels, creatures can evolve. Which are in two stages: Level 40 and Level 80 - Once your creature reaches that level, you can pay a small fee to evolve it.
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/4e0f2c0a-94ac-4527-a55d-ebeba463a980)
+
+Each evolution increases the pet overall stats by 10%
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/34e5c5af-d0f7-4cf9-9048-6c6a719bcdf5)
+
+Some creatures, however, do not evolve. They're usually a bit stronger for that reason.
+
+### Training Pets
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/9b226f30-dbaf-46d6-9300-87ce86c1e7d0)
+
+It's possible to raise the training level of the creature to up to level 10. Each training raises the pet base stats by 4%. The formula applied: ``baseStat * trainLevel * .04f``
+
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/48642535-3add-4661-9b36-2a0bcb900c16)
+
+While training, the creature is unable to fight or to be sold. It will remain training with the following formula: (3 hours * current train level) So, if you train a creature from train level 2 to train level 3, it will take 6 hours until it is done.
+
+![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/77bccf66-97c0-40ff-a40e-bbe415594bf9)
+
 ### Fighting Points
 ![image](https://user-images.githubusercontent.com/12151584/135701088-4c1ef8ad-bdb9-4d57-87fc-7a1ea6e324b4.png)
 
-Fighting points are a currency used to fight other players. Whenever you fight, you spend 1 fight point. When it reaches 0, you can spend 0.5N to add an additional 250 fighting points to your balance.
+Fighting points are a currency used to fight other players. Whenever you fight, you spend 1 fight point. When it reaches 0, you can spend 0.25N to add an additional 100 fighting points to your balance. Additionally you receive an egg when refilling your fight balance with a chance of 97% getting a common egg and 3% getting a rare egg. This costs are used to cover the gas and storage costs of the fighting system.
 
 ### Allowance
 ![image](https://user-images.githubusercontent.com/12151584/135701096-0049c1b5-72fc-4a88-a0c2-ed6cc937e073.png)
