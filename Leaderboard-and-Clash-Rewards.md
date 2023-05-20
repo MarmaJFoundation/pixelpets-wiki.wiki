@@ -1,10 +1,10 @@
 ## Some competition
-![image](https://user-images.githubusercontent.com/12151584/135701522-4b243c03-eb18-4b73-a830-ed9f388c5488.png)
+![sc1](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/cd77568a-ba34-486e-891b-4a980db6ad92)
 
 So is that it? I just hatch pets and watch them grow?
 Well, no! You can fight with other players, of course!
 
-![image](https://user-images.githubusercontent.com/12151584/135701500-46edb7f7-855c-4628-a380-2cfdcb09be01.png)
+![sc2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/e778c87d-330f-496b-b38d-e11e4a44994e)
 
 Theres a bit to unpack here, so let's go through it by order!
 Right at the top there, you can see yourself where I marked (YOU)
@@ -13,13 +13,13 @@ Right under that, you can see another rank player, you can see its trophy right 
 Next to the trophy, you can see the player's rank (2.)
 Rank is increased/decreased at the end of matches, whenever you win or lose one.
 
-![image](https://user-images.githubusercontent.com/12151584/135701433-be674c6f-7828-4105-a398-4996f1ae251e.png)
+![sc3](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/34cbe435-d652-4af0-8aa9-6ab8a048218d)
 
 On the right of the players, you can see their loadout, in other words, the last 3 pets they used to fight! You can even check the name of the pets by hovering them (3.)
 Finally, at the top, you can switch between the global ladder (4.) and the clash ladder (5.)
 
 ### Tournaments
-![image](https://user-images.githubusercontent.com/12151584/135701605-881cdc3d-7916-4cfa-afd1-9f40209b1c6d.png)
+![t](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/7707c762-a5e5-4684-9dd1-ce12b8f5d5a3)
 
 Tournaments happen every week, at the end of each week, winners are announced and those winners will receive prizes. The winners are decided by how many matches they won on the period of the tournament (which lasts for a week)
 
@@ -31,6 +31,7 @@ Every week on Tuesday at 5-7PM UTC rewards are distributed.
 
 Global Ladder
 | Place | Pixeltoken |
+| --- | --- |
 | 1 | 250 |
 | 2 | 200 |
 | 3 | 150 |
@@ -44,6 +45,7 @@ Global Ladder
 
 Clash Ladder
 | Place | Pixeltoken |
+| --- | --- |
 | 1 | 160 |
 | 2 | 125 |
 | 3 | 110 |
