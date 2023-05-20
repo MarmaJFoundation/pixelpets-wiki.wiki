@@ -62,8 +62,7 @@ Once in here, you can see your pet stats, but there's not a lot of info about th
 ### Level
 ![level](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/fff27d06-4a03-4b95-9eca-cd635e36319f)
 
-The level of the pet. Each level increases the stats of the pet by 2%. Also the injured duration raises with each level.
-You can also check the progress of the level on the exp bar right next to it.
+The level of the pet. Each level increases the stats of the pet by 2%. Also the injured duration raises with each level. You can also check the progress of the level on the experience bar right next to it. The formula applied is: ```baseStat * level / 33```
 
 ### Training Level
 ![tl](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/7647944f-afa3-4622-b8bc-fd28ba07cc86)
@@ -73,7 +72,7 @@ It's possible to raise the training level of the creature to level 10. Each trai
 ### Powerlevel
 ![pl](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/42d73041-cfec-411c-8742-8ee31377507a)
 
-The powerlevel is a random number between 30 and 100 and affects the stats of the pet based on it's value. 30 decreases the stats by 20%, 100 increases the stats by 60%.
+The power level is a random number between 30 and 100 and affects the stats of the pet based on it's value. 30 decreases the stats by 20%, 100 increases the base stats by 60%. The formula applied is: ```baseStat * (powerlevel - 65) / 50```
 
 ### Attack Type
 ![at](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/99609b51-d456-486d-bf2f-0028ae350d6e)
@@ -109,7 +108,7 @@ Speed increases the chance that your creature will dodge an attack.
 ![rarity](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/69ec30d7-36ad-4001-9c8a-ab4f929ad84e)
 
 The creature's rarity is tied to the egg from which it hatched from. The rarity of a creature will increase its stats by 10% for each rarity rank.
-Being Common: 10%, Rare: 20%, Epic: 32%, Legendary 45%
+Being ```Common: 10%, Rare: 20%, Epic: 32%, Legendary 45%```
 
 ### Drop Chance
 Some pets get hatched more often then others pets, currently there are 3 categories: Common: 85% Rare: 19% Very Rare: 1%
