@@ -77,12 +77,12 @@ The power level is a random number between 30 and 100 and affects the stats of t
 ### Attack Type
 ![at](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/99609b51-d456-486d-bf2f-0028ae350d6e)
 
-The Element type the creature will inflict when attacking. This element reacts with other elements, having a stronger effect against some elements and weaker against others. For more information go to: https://github.com/MarmaJFoundation/pixelpets-wiki/wiki/Pets-Overview#pet-type-calculation
+The Element type the creature will inflict when attacking. This element reacts with other elements, having a stronger effect against some elements and weaker against others. For more information go to [Pet Type Calculator](https://github.com/MarmaJFoundation/pixelpets-wiki/wiki/Pets-Overview#pet-type-calculation)
 
 ### Body Type
 ![bt](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/faf3e4bc-da16-43a3-974d-367e2546c46e)
 
-The Element type of the creature. When received damage from another element, the creature will take more damage from some elements and less from others. For more information go to: https://github.com/MarmaJFoundation/pixelpets-wiki/wiki/Pets-Overview#pet-type-calculation
+The Element type of the creature. When received damage from another element, the creature will take more damage from some elements and less from others. For more information go to [Pet Type Calculator](https://github.com/MarmaJFoundation/pixelpets-wiki/wiki/Pets-Overview#pet-type-calculation)
 
 ### Damage
 ![dmg](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/9b6b359a-7094-4c12-a209-ca71999ba771)
