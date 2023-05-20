@@ -18,7 +18,7 @@ In order: Phybo, Snock and Clyn
 
 ## Common Drops
 
-**Ignim, Volbrite(level 40+), Helion(level 80+)**
+### **Ignim, Volbrite(level 40+), Helion(level 80+)**
 
 ![Ignim, Volbrite(level 40+), Helion(level 80+)](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/454d9ee3-778f-4863-882c-c5300e669f31)
 
