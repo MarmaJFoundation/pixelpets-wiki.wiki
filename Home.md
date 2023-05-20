@@ -1,27 +1,42 @@
+## Upcoming
+- [ ] Sold pets global history
+- [ ] More evolutions
+- [ ] Better staggered rewards
+
 ## The Main Menu
 Yay! you're in pixel pets. Now whats all this stuff about?
 I will go over each element and explain what it does, so you can start breeding pets and fighting in no time.
 
 ### Adding pixel tokens
-![image](https://user-images.githubusercontent.com/12151584/135686980-1cda999b-90dd-4acc-9e87-fc04fe0caa6a.png)
+![adding pxt](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/5ac4bd26-89ad-45d9-a7e7-cce9f65727bd)
 
 To get started, you will want to add some pixel tokens. To do that, simply click that "+" button right next to your account name.
-Following that, you can swap Near for some PXT on our website. But fear not! If you cannot do that yet, you can still continue.
+You will be taken to Ref Finance, where you can swap Near for PXT, which you have to wrap into wNear first.
+![adding pxt 2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/791c5664-a427-450e-a89f-f7d8debc8d0e)
+
+Once confirmed, you can now swap it into PXT
+![adding pxt 3](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/7dc3dfe9-048b-47ab-a0a2-1a6ab414734f)
+
+Refreshing the game page should display your newly acquired PXT! Congratulations :)
 
 ### Your pets
-![image](https://user-images.githubusercontent.com/12151584/135687231-95a4a27e-9dcd-488f-9b24-a41f30e5a7d8.png)
+![your pets](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/e31fc921-0bb7-4302-b6ad-9bb61f5e0abc)
 
 This is where you will find all the pets you have! You always start with these 3, so you can check out how the game works.
 Speaking of which, let's try and do that, shall we?
 
+### Starter Pets
+
+Each player starts with 3 starter pets: Phybo, Clin and Snock. These pets are very weak, but good enough to get your start into the game! Phybo, Clin and Snock can't hatch from eggs, since they are just weak starter pets.
+
 ## Fighting
 Select your 3 pets on the right by either right clicking them, or pressing the "Select Pet" button.
 
-![image](https://user-images.githubusercontent.com/12151584/135687399-6cc92364-4933-420c-b963-9c180a430a42.png)
+![fighting 1](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/adbf3335-44d8-49bc-b698-c4b9684d538d)
 
 Once they're all selected, just press the "Search Match" button and wait a little bit!
 
-![image](https://user-images.githubusercontent.com/12151584/135687493-26c07869-f93e-48aa-8912-b3cea6f4fee2.png)
+![fighting 2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/a87d47fd-c323-4124-8957-dd16fb396ea2)
 
 ### Combat System
 The combat is automatic, and the way it works is very simple. 
@@ -29,7 +44,7 @@ Each player attacks within the order of their creatures in crescent order.
 Being Pet #1 the first attacker on each side, and up to Pet #3. 
 This sequence loops until one of the players has lost all of his pets in combat and the winner is decided. 
 
-![image](https://user-images.githubusercontent.com/12151584/135687748-cf5a145d-0dd8-460d-8b16-a64938174fcf.png)
+![cs1](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/57386625-21c1-4d4b-a0ab-24b53193011d)
 
 You can speed up the fight by clicking the buttons on the bottom!
 At the end of the match, each pet gets 50 experience, and pets that fainted will be injured for a period that is equivalent to its level.
@@ -38,14 +53,14 @@ You also get or lose some ranking, depending if you've won!
 Now, what exactly decides who won? Let's look at the stats each pet has, shall we?
 To do so, simply click in one of your pets on the right tab!
 
-![image](https://user-images.githubusercontent.com/12151584/135688086-c8d85dcb-e42c-464b-9b52-c6030f46dee2.png)
+![cs2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/ced23ece-cd00-4303-b0fd-1a9503f59145)
 
 Once in here, you can see your pet stats, but there's not a lot of info about them, so, let me tell you how each one works.
 
-![image](https://user-images.githubusercontent.com/12151584/135688269-15bdda8f-6c1f-43f4-b9b9-c2a637a089be.png)
+![cs3](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/5c5a05b9-c206-4987-a4e3-efea9dbc4475)
 
 ### Level
-![image](https://user-images.githubusercontent.com/12151584/135688347-0c058ba4-b4c1-4e2e-9365-7b86567358ff.png)
+![level](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/fff27d06-4a03-4b95-9eca-cd635e36319f)
 
 The level of the pet. Each level increases the stats of the pet by 2%. Also the injured duration raises with each level.
 You can also check the progress of the level on the exp bar right next to it.
