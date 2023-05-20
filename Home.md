@@ -66,47 +66,47 @@ The level of the pet. Each level increases the stats of the pet by 2%. Also the 
 You can also check the progress of the level on the exp bar right next to it.
 
 ### Training Level
-![image](https://user-images.githubusercontent.com/12151584/135688447-3a45899c-b319-4f7b-b3f1-33cb81f826d6.png)
+![tl](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/7647944f-afa3-4622-b8bc-fd28ba07cc86)
 
 It's possible to raise the training level of the creature to level 10. Each training raises the pet stats by 2%.
 
 ### Powerlevel
-![image](https://user-images.githubusercontent.com/12151584/135688556-bf1f94e3-637c-4c23-9dfe-9549497ddf86.png)
+![pl](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/42d73041-cfec-411c-8742-8ee31377507a)
 
 The powerlevel is a random number between 30 and 100 and affects the stats of the pet based on it's value. 30 decreases the stats by 20%, 100 increases the stats by 60%.
 
 ### Attack Type
-![image](https://user-images.githubusercontent.com/12151584/135700952-e0707a19-edc8-484d-807a-7847c04d0799.png)
+![at](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/99609b51-d456-486d-bf2f-0028ae350d6e)
 
 The Element type the creature will inflict when attacking. This element reacts with other elements, having a stronger effect against some elements and weaker against others. 
 
 ### Body Type
-![image](https://user-images.githubusercontent.com/12151584/135700942-18dbf96f-3ca5-4abd-8796-755f6a8ad2c6.png)
+![bt](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/faf3e4bc-da16-43a3-974d-367e2546c46e)
 
 The Element type of the creature. When received damage from another element, the creature will take more damage from some elements and less from others.
 
 ### Damage
-![image](https://user-images.githubusercontent.com/12151584/135700967-bb940ce8-8af8-472a-aaa9-c67e7a6aa84d.png)
+![dmg](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/9b6b359a-7094-4c12-a209-ca71999ba771)
 
 Damage is the raw amount of damage a creature can cause, this by-passes the element synergy, but can be dodged.
 
 ### Armor
-![image](https://user-images.githubusercontent.com/12151584/135700985-86e44aaf-159c-488d-8b5a-7ec1f2ad0195.png)
+![armor](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/60101154-c449-439c-a384-915d637c9596)
 
 Armor is how much raw damage a creature can soak, this does not apply for magical damage.
 
 ### Magic
-![image](https://user-images.githubusercontent.com/12151584/135700981-233d0296-2a8e-4ba2-b4cc-3bfecda9b4e1.png)
+![magic](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/c322855d-c02e-4f00-8c09-15f9e70ab073)
 
 Magical damage is the element damage a creature can inflict, it can by-pass defense but can also be dodged.
 
 ### Speed
-![image](https://user-images.githubusercontent.com/12151584/135700971-2c3777e2-a475-4c86-8e74-8915c6a28949.png)
+![speed](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/0c22340f-16d4-49bc-aa4a-93464357fc5d)
 
 Speed increases the chance that your creature will dodge an attack.
 
 ### Rarity
-![image](https://user-images.githubusercontent.com/12151584/135701023-36afbf81-d3d4-4718-bf1c-082c12290b3e.png)
+![rarity](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/69ec30d7-36ad-4001-9c8a-ab4f929ad84e)
 
 The creature's rarity is tied to the egg from which it hatched from. The rarity of a creature will increase its stats by 10% for each rarity rank.
 Being Common: 10%, Rare: 20%, Epic: 32%, Legendary 45%
@@ -150,26 +150,27 @@ A lot of players just want to make a quick buck, take advantage of that! You can
 
 ### Evolving Pets
 At certain levels, creatures can evolve. Which are in two stages: Level 40 and Level 80 - Once your creature reaches that level, you can pay a small fee to evolve it.
-![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/4e0f2c0a-94ac-4527-a55d-ebeba463a980)
+![ep1](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/4cb9bb08-4438-432e-87a2-5b227e74184b)
 
 Each evolution increases the pet overall stats by 10%
-![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/34e5c5af-d0f7-4cf9-9048-6c6a719bcdf5)
+
+![ep2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/3f7eae7e-1bfa-4b0c-88f9-8c065376307c)
 
 Some creatures, however, do not evolve. They're usually a bit stronger for that reason.
 
 ### Training Pets
-![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/9b226f30-dbaf-46d6-9300-87ce86c1e7d0)
+![tp1](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/60b03380-9b87-429b-859f-252c6eb28379)
 
 It's possible to raise the training level of the creature to up to level 10. Each training raises the pet base stats by 4%. The formula applied: ``baseStat * trainLevel * .04f``
 
-![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/48642535-3add-4661-9b36-2a0bcb900c16)
+![tp2](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/3229dbd9-89a2-4747-988a-1887a824020b)
 
 While training, the creature is unable to fight or to be sold. It will remain training with the following formula: (3 hours * current train level) So, if you train a creature from train level 2 to train level 3, it will take 6 hours until it is done.
 
-![image](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/77bccf66-97c0-40ff-a40e-bbe415594bf9)
+![tp3](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/39914940-aca4-4df3-8bfb-9a2f38f3ca91)
 
 ### Fighting Points
-![image](https://user-images.githubusercontent.com/12151584/135701088-4c1ef8ad-bdb9-4d57-87fc-7a1ea6e324b4.png)
+![fp](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/fccce944-ece5-4edc-8e28-979bd1d5a0b3)
 
 Fighting points are a currency used to fight other players. Whenever you fight, you spend 1 fight point. When it reaches 0, you can spend 0.25N to add an additional 100 fighting points to your balance. Additionally you receive an egg when refilling your fight balance with a chance of 97% getting a common egg and 3% getting a rare egg. This costs are used to cover the gas and storage costs of the fighting system.
 
