@@ -1,4 +1,4 @@
-![Screenshot 2023-06-19 201446(2)](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/74c17100-3d7a-4c84-b121-c50249aea800)
+![PixelPets-logo(2)](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/530248f3-5e7b-4a2d-bb66-91cf4b588004)
 
 ## Upcoming
 - [ ] Sold pets global history
