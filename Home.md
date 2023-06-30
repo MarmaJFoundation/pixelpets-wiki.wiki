@@ -6,6 +6,8 @@
 - [ ] Better staggered rewards
 
 ## The Main Menu
+![Screenshot 2023-06-30 115303](https://github.com/MarmaJFoundation/pixelpets-wiki/assets/100770363/6887c829-b9ac-48fd-aa1a-24dc7337eda0)
+
 Yay! you're in pixel pets. Now whats all this stuff about?
 I will go over each element and explain what it does, so you can start breeding pets and fighting in no time.
 
